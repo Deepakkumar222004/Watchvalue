@@ -15,7 +15,7 @@ DB_CONFIG = {
     "host": os.getenv("WV_DB_HOST", "localhost"),
     "port": int(os.getenv("WV_DB_PORT", "3306")),
     "user": os.getenv("WV_DB_USER", "root"),
-    "password": os.getenv("WV_DB_PASSWORD", "Dk7678"),   # <- put your MySQL password here or in WV_DB_PASSWORD
+    "password": os.getenv("WV_DB_PASSWORD", ""),   # <- put your MySQL password here or in WV_DB_PASSWORD
 }
 SCHEMA_PATH = BASE_DIR / "database" / "schema.sql"
 
